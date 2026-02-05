@@ -1,0 +1,14 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: skmgha2
+  description: Python app that displays time - named skmgha2
+  annotations:
+    github.com/project-slug: Backstage-IDP-PoC/skmgha2
+    backstage.io/techdocs-ref: dir:.
+    jenkins.io/job-full-name:  Backstage_PoC/skmgha2/main
+spec:
+  type: service
+  owner: development
+
+  lifecycle: experimental
